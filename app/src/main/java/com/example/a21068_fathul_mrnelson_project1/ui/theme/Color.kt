@@ -1,4 +1,4 @@
-package com.example.a21068_fathul_mrnelson_lab4.ui.theme
+package com.example.a21068_fathul_mrnelson_project1.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

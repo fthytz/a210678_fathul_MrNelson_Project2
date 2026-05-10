@@ -1,4 +1,4 @@
-package com.example.a21068_fathul_mrnelson_lab4.ui.theme
+package com.example.a21068_fathul_mrnelson_project1.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
@@ -37,7 +37,7 @@ private val LightColorScheme = lightColorScheme(
 )
 
 @Composable
-fun A21068_fathul_MrNelson_lab4Theme(
+fun MrNelsonProject1Theme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     // Dynamic color is available on Android 12+
     dynamicColor: Boolean = true,

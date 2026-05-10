@@ -4,15 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.a21068_fathul_mrnelson_lab4"
-    compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
-    }
+    namespace = "com.example.a21068_fathul_mrnelson_project1"
+    compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.a21068_fathul_mrnelson_lab4"
+        applicationId = "com.example.a21068_fathul_mrnelson_project1"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
@@ -51,6 +47,7 @@ dependencies {
     implementation(libs.androidx.compose.material.icons.extended)
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
+    implementation(libs.coil.compose)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
